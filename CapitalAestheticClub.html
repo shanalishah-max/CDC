@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDC Capital Aesthetic Club</title>
+    <link rel="icon" type="image/x-icon" href="./Icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+       body{
+        background-color: #FBFFFF;
+        font-family:sans-serif;
+       }
+
+       /* Custom Navbar Styling */
+    .navbar {
+      background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);  
+    }
+
+    .tabs{
+      width: 100%;
+      position: sticky;
+    top: 1px;
+    top: -1px;
+    z-index: 9999;
+    }
+
+
+    .navbar-brand{
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: lightblue !important;
+      letter-spacing: 1px;
+    }
+    .navbar-nav{
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+    
+
+    .nav-link {
+      color: lightblue !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+
+  .nav-item{
+      padding: 0.5rem;
+     transition: all 0.3s;
+    }
+
+     .nav-item:hover,
+    .nav-item.active {
+      color: white !important;
+       background: #00B0E9;
+       border-radius: 0.2rem;
+    }
+
+    .btn-custom {
+      background-color: #F82629;
+      color: white;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 0.5rem 1.25rem;
+      transition: 1s;
+    }
+
+    .btn-custom:hover {
+      background-color: #00B0E9;
+      
+      color: white;
+     
+    }
+    .cdc{
+      font-weight: 700;
+      font-size: 1rem;
+      margin: auto  0;
+      color: #F62628;
+      text-transform: uppercase;
+    }
+
+    .promise{
+       background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+      color: white;
+    }
+
+
+       
+        .cdc {
+            font-size: 1rem;
+            font-weight: bold;
+            color: #F82629;
+            /* text-shadow: 0 0 10px rgba(255, 94, 142, 0.7), 1px 1px 3px rgba(0,0,0,0.1); */
+            animation: pulseSway 2.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) infinite;
+        }
+
+ @keyframes pulseSway {
+            0%, 100% {
+                transform: scale(1) translateX(0) rotate(0deg);
+                opacity: 1;
+                color: #2e4965;
+            }
+            50% {
+                transform: scale(1.1) translateX(8px) rotate(1deg);
+                opacity: 0.9;
+                color: #F82629;
+            }
+            75% {
+                transform: scale(1.05) translateX(-8px) rotate(-1deg);
+                opacity: 0.95;
+                color: #3676B8;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .imgs{
+        background-image:url('https://static.vecteezy.com/system/resources/previews/042/231/604/non_2x/health-care-medical-science-with-icon-digital-technology-world-concept-modern-business-innovation-treatment-medicine-abstract-about-hi-tech-future-blue-background-and-medical-research-vector.jpg');
+        background-size: contain;
+        background-size: cover;
+        
+        height: 830px;
+        background-repeat: no-repeat;
+        
+        
+  
+      }
+      .heading1,.heading2,.heading3{
+        font-size: 4rem;
+        font-weight: 700;
+        margin: 1rem 0;
+      }
+      .heading-f{
+        font-weight: 700;
+      }
+
+      .about,.about2,.about3{
+        color: #F82629;
+      }
+      .para1,.para2,.para3{
+        font-size: 1.2rem;
+      }
+      .button1{
+        background-color: #F82629;
+        border: none;
+        padding: 15px 35px;
+        transition: 0.5s;
+        
+      }
+      .button2{
+        background-color: #F82629;
+        border: none;
+        padding: 0px 15px;
+        transition: 1s;
+        
+      }
+      .button1:hover,.button2:hover{
+        background-color: #00B0E9;
+        transform: scale(1.05);
+      }
+      .button1 a,.button2 a{
+        text-decoration: none;
+        color: white;
+        font-weight: 600;
+
+      }
+      .img-back,.img-back-why,.img-back-celebrate{
+        height: 70vh;
+        background-image: url(./Aesthetic.jpg) ;
+        background-attachment: fixed;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+      .img-back-why{
+         height: 100vh;
+      }
+    
+      .img-back-celebrate{
+        height: 70vh;
+        background-image: url(./dermatology.png) ;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+    
+     
+      .trans{
+        position: absolute;
+        width: 100%;
+        height: 70vh;
+        background-color: rgba(0,0,0,0.5);
+
+      }
+      .trans-why{
+        position: absolute;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(0, 61, 111, 0.9);
+      }
+      .trans-celebrate{
+        position: absolute;
+        width: 100%;
+        height: 70vh;
+        background-color: rgba(0, 61, 111, 0.9);
+      }
+
+      .section4{
+        height: 45vh;
+      }
+      .section3{
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+      }
+
+
+
+        .nav-link-foot{
+        color: lightblue;
+        transition: all 0.3s;
+      }
+      
+
+      .nav-link-foot:link {
+      text-decoration: none;
+      }
+
+     .nav-link-foot:visited {
+      text-decoration: none;
+      }
+
+      .nav-link-foot:hover {
+        text-decoration: underline;
+         color: red !important;
+        cursor: pointer;
+       }
+
+
+
+
+      .f-para{
+        transition: all 0.3s;
+      }
+
+      .f-para:hover{
+        color: red;
+        cursor: pointer;
+      }
+      .icons-f{
+        transition: all 0.3s;
+      }
+      .icons-f:hover{
+        color: red;
+        cursor: pointer;
+      }
+      .footer{
+         background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);  
+      color: lightblue;
+      }
+      .foot{
+        width: 70%;
+        margin: auto;
+      }
+     
+
+      .crd{
+        border-radius: 1rem;
+        box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+        transition: all 0.4s;
+      }
+      .crd:hover{
+        scale: 1.1;
+      }
+      .crd img{
+        border-radius: 1rem 1rem 0 0;
+      }
+
+      .crd{
+        height: 35rem;
+      }
+
+      .Dr{
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+        height: 20rem;
+       background: linear-gradient(90deg,#031930, #3676B8);
+       color: white;
+      }
+      .Dr-m{
+        margin-top: -10rem;
+        position: relative;
+        z-index: 999;
+        
+      }
+
+      .beauty-img{
+        
+        border-radius: 15px 0 15px 0;
+        transition: all 0.4s;
+      }
+
+      .beauty-img:hover{
+        border-radius: 0px 15px 0 15px;
+        scale: 1.05;
+      }
+
+      .services{
+        background: linear-gradient(90deg,#031930, #3676B8);
+      }
+
+      .services{
+        color: lightblue;
+      }
+      .s-crd{
+        cursor: pointer;
+      }
+      .s-crd h2{
+        transition: all 0.3s;
+      }
+      .s-crd:hover h2{
+        color: #26E1B2;
+      }
+
+    
+
+
+    @media (max-width: 991px) {
+      .navbar-nav {
+        text-align: center;
+      }
+      .btn-custom {
+        margin-top: 10px;
+      }
+    }
+
+    .content-ambo{
+      position: absolute;
+      z-index: 999;
+      width: 40%;
+      top: 7rem;
+      left: 15rem;
+      color: white;
+    }
+    .content-ambo-why{
+      position: absolute;
+      z-index: 999;
+      width: 80%;
+      top: 1rem;
+      left: 1rem;
+      color: white;
+    }
+
+    .content-ambo-celebrate{
+      text-align: center;
+      position: absolute;
+      z-index: 999;
+      width: 80%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+    }
+
+    .crd-last{
+     box-shadow: rgba(0, 0, 0, 0.15) 2.4px 2.4px 3.2px;
+       border-radius: 1rem;
+        padding: 2rem;
+    }
+
+    .icons-last i{
+        transition: all 0.3s;
+    }
+
+    .icons-last i:hover{
+        color: #00B0E9;
+        cursor: pointer;
+    }
+
+
+
+  /* Modal background */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    /* Modal content */
+    .modal-content {
+      background: white;
+      width: 500px;
+      margin: 10% auto;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 0.3s;
+      position: relative;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Close button */
+    .close {
+      position: absolute;
+      right: 2rem;
+      top: 1.2rem;
+      font-size: 2rem;
+      color: #555;
+      cursor: pointer;
+      padding: 0 0.7rem;
+      border-radius: 1rem;
+      transition: all 0.4s;
+    }
+    .close:hover{
+      background: red;
+      color: white;
+    }
+
+    .m-heading {
+      text-align: left;
+      color: #222;
+      margin-bottom: 15px;
+      font-weight: 700;
+      
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    .modal-btn.submit {
+      background: #e60000;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .modal-btn.submit:hover {
+      background: #cc0000;
+    }
+
+    .modal-para {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .modal-para a {
+      color: #e60000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+
+    
+  <!-- Navbar Start -->
+ <div class="w-100 tabs">
+   <nav class="navbar navbar-expand-lg navbar-dark d-flex justify-content-center align-items-center">
+    <div class="d-flex justify-content-between gap-5 align-items-center">
+      <a class="navbar-brand" href="./index.html"><img src="./LOGO CD.png" width="170px"   alt=""></a>
+      
+      </button>
+      <h3 class="cdc">Capital Diagnostic Centre</h3>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./ConsultantClinic.html">Consultant Clinic</a>
+          </li>
+          <li class="nav-item active">
+            <a class="nav-link" href="./CapitalAestheticClub.html">Capital Aesthetic Club</a>
+          </li>
+         
+          <li class="nav-item">
+            <a class="nav-link" href="./About.html">About</a>
+          </li>
+
+
+           <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="navbarDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./branches.html">Branches</a></li>
+              <li><a class="dropdown-item" href="./contact.html">Contact Us</a></li>
+              <li><a class="dropdown-item" href="./cdcPharmacies.html">CDC Pharmacies</a></li>
+            
+            </ul>
+          </li>
+          <li class="ms-lg-3">
+            <button class="btn btn-danger button1" id="openSignup"> <a href="#">Sign Up</a></button>
+            <button class="btn btn-danger button1" id="openLogin"> <a href="#">Login</a></button>
+           
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+ </div>
+  <!-- Navbar End -->
+
+
+ <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeLogin">&times;</span>
+      <h2 class="m-heading">Login</h2>
+      <input class="modal-input"  type="email" placeholder="Email" required>
+      <input class="modal-input"  type="password" placeholder="Password" required>
+      <button class=" modal-btn submit">Login</button>
+      <p class="modal-para">Don't have an account? <a href="#" id="switchToSignup">Signup</a></p>
+    </div>
+  </div>
+
+  <!-- SIGNUP MODAL -->
+  <div id="signupModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeSignup">&times;</span>
+      <h2 class="m-heading">Signup</h2>
+      <input  class="modal-input" type="text" placeholder="Full Name" required>
+      <input class="modal-input"  type="email" placeholder="Email" required>
+      <input class="modal-input"  type="password" placeholder="Password" required>
+      <button class=" modal-btn submit">Signup</button>
+      <p class="modal-para">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+<!-- Section Consultant -->
+
+
+    <div class="Ambulance " style="position: relative;">
+     <div class="content-ambo" >
+       <h4>We are here for your care <hr style="width: 17rem;height: 5px;"> </h4>
+       <h2 class="heading3">CAPITAL AESTEHTIC CLUB</h2>
+       <p>Beauty Is About Being Comfortable In Your Own Skin. It's About <br> Knowing & Accepting Who You Are.</p>
+      
+     </div>
+      <div class="img-back">
+        <div class="trans"></div>
+        
+        
+      </div>
+
+    </div>
+
+
+
+
+
+
+
+    <!-- Section Dr Mehnoor -->
+
+    <div class="container  py-5 px-5 Dr-m">
+        <div class="row text-center Dr justify-content-center align-items-center">
+            <div class="col-lg-8">
+                <h2 style="font-weight: 700;">Dr. Mahnoor</h2>
+                <p>On the other hand we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment so blinded by desire that they </p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Section Dr info -->
+
+    <div class="container my-5 px-5 py-5">
+        <div class="row">
+            <div class="col-lg-4 d-flex flex-column gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/Medical-Surgical.png" width="60px" alt="">
+                <h2 style="font-weight: 800;">Cutting Edge Techniques</h2>
+                <p>Step into the future of aesthetics with our state-of-the-art technology. From advanced laser therapies to non-surgical facial rejuvenation, we harness the power of innovation to bring you the best results.</p>
+            </div>
+            <div class="col-lg-4 d-flex flex-column justify-content-between">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/tool-bok-medical.png" width="60px" alt="">
+                <h2 style="font-weight: 800;">Safety First</h2>
+                <p>Your well-being is our top priority. Rest easy knowing that at CAC, we prioritize safety above all else, implementing stringent measures to guarantee a secure and comfortable aesthetic journey.</p>
+            </div>
+            <div class="col-lg-4 d-flex flex-column justify-content-between">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/General-Medical.png" width="60px" alt="">
+                <h2 style="font-weight: 800;">Personalized Care</h2>
+                <p>Experience beauty tailored uniquely for you with our commitment to personalized care, ensuring every treatment aligns seamlessly with your individual needs and desires.</p>
+            </div>
+            
+        </div>
+    </div>
+
+
+
+    <!-- Section About -->
+
+    <div class="container my-5 px-5 py-5">
+        <div class="row">
+            <div class="col-lg-5">
+                <img class="beauty-img" src="./bauty.webp" width="100%" alt="">
+            </div>
+            <div class="col-lg-7 d-flex flex-column gap-3">
+                 <h6 style="font-weight: 700;color: #26E1B2;">About Us </h6>
+                 <h2 style="font-weight: 800;">Transform Your Beauty at Capital Aesthetic Clinic</h2>
+                 <p>At Capital Aesthetic Clinic, we believe that beauty is an art, and we are here to sculpt perfection. As a leading force in the realm of dermatology and aesthetics, we welcome you to indulge in a world where science meets artistry, and your skin becomes our canvas.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- Section Our Services -->
+
+    <div class="container-fluid services">
+        <div class="container mt-5 py-5 px-5">
+            <h2 style="font-weight: 800;text-align: center;margin-bottom: 3rem;">Our Services</h2>
+
+
+
+
+
+           <div class="row my-3 py-3">
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/brain-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">BB Glow</h2>
+                <p>Unveil a flawless complexion effortlessly with BB Glow, a micro-needling and tinted serum treatment for a semi-permanent foundation effect, ensuring you're ready for any occasion.</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/bed-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Treatment of Iron</h2>
+                <p>Boost skin vitality with our Iron Treatment, addressing deficiencies for improved blood circulation and oxygenation, promoting a healthier, vibrant complexion.</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/tool-bok-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Food Drug Therapy</h2>
+                <p>Revitalize your skin with our holistic Food Drug Therapy, blending specialized nutrition and supplements for an inside-out approach to radiant health.</p>
+            </div>
+            
+        </div>
+
+
+
+
+
+
+
+
+
+
+           <div class="row my-3 py-3">
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/bed-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Mole Removal</h2>
+                <p>Bid farewell to unwanted moles with our safe and effective Mole Removal procedure, restoring a flawless look and boosting your confidence.</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/brain-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Fillers and Botox</h2>
+                <p>Turn back time and restore volume with our expertly administered Fillers and Botox treatments, designed to smooth away wrinkles and fine lines, revealing a naturally youthful and rejuvenated version of you.</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/tool-bok-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Mesotherapy Treatment</h2>
+                <p>Revitalize and rejuvenate your skin with Mesotherapy, a personalized treatment that delivers a potent blend of vitamins, minerals, and amino acids for a refreshed and glowing appearance.</p>
+            </div>
+            
+        </div>
+
+
+
+
+
+
+
+
+           <div class="row my-3 py-3">
+            <div class="col-lg-4 s-crd d-flex flex-column  justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/brain-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Vitaminc C Treatment</h2>
+                <p>Infuse your skin with the power of Vitamin C. Our specialized treatment nourishes and revitalizes, promoting collagen production and leaving your skin with a healthy, radiant complexion.</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/tool-bok-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Whitening Therapy</h2>
+                <p>People to provide made medical education College was established in vision by group of dedicated</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/bed-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Mole Removal</h2>
+                <p>Bid farewell to unwanted moles with our safe and effective Mole Removal procedure, restoring a flawless look and boosting your confidence.</p>
+                
+            </div>
+            
+        </div>
+
+
+
+
+
+
+
+           <div class="row my-3 py-3">
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/bed-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Exosomes Therapy</h2>
+                <p>Harness the regenerative potential of Exosomes Therapy, a cutting-edge treatment that promotes cellular repair and regeneration, leaving your skin with a renewed and revitalized appearance.</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/brain-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Chemical Peels</h2>
+                <p>Unveil a fresh layer of radiant skin with our Chemical Peels, tailored to address specific skin concerns and promote a smoother, more even complexion, revealing your natural beauty.</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/tool-bok-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Stem Cell Therapy</h2>
+                <p>Rewind the clock on aging with Stem Cell Therapy, a regenerative treatment that harnesses the power of your body's own cells to rejuvenate and revitalize your skin for a youthful, luminous appearance.</p>
+                
+            </div>
+            
+        </div>
+
+
+
+
+
+
+
+
+           <div class="row my-3 py-3">
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/eye-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Microneedling with PRP</h2>
+                <p>Experience the power of collagen stimulation and skin revitalization with Microneedling paired with PRP (Platelet-Rich Plasma), a dynamic duo that promotes a youthful, glowing complexion.</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/doctor-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Candela Laser Hair Removal</h2>
+                <p>Embrace the freedom of smooth, hair-free skin with our Candela Laser Hair Removal, a cutting-edge solution that ensures long-lasting results, leaving you confidently ready for any occasion.</p>
+            </div>
+            <div class="col-lg-4 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/generel-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Bridal Package</h2>
+                <p>Elevate your wedding day glow with our exclusive Bridal Package, a curated blend of rejuvenating treatments designed to enhance your natural beauty and leave you radiant on your special day.</p>
+                
+            </div>
+            
+        </div>
+
+
+
+
+    
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Section why Choose us -->
+
+
+
+
+
+
+
+
+
+    <div class="cont d-flex my-5 py-5">
+       <div class="col-lg-6">
+
+        <img src="https://cdc.net.pk/wp-content/uploads/2023/12/pexels-anna-shvets-4586728-1024x683.jpg" width="100%" height="100%" alt="">
+
+
+
+        
+
+    
+       </div>
+
+
+
+
+       <div class="col-lg-6">
+
+         <div class="Ambulance" style="position: relative;">
+     <div class="content-ambo-why" >
+       
+       <h2 class="heading-why px-3 mt-4">Why Choose Us?</h2>
+
+
+       <div class="row my-5 px-3">
+        <div class="col-lg-6 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/eye-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Microneedling with PRP</h2>
+                <p>Experience the power of collagen stimulation and skin revitalization with Microneedling paired with PRP (Platelet-Rich Plasma), a dynamic duo that promotes a youthful, glowing complexion.</p>
+            </div>
+            <div class="col-lg-6 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/doctor-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Candela Laser Hair Removal</h2>
+                <p>Embrace the freedom of smooth, hair-free skin with our Candela Laser Hair Removal, a cutting-edge solution that ensures long-lasting results, leaving you confidently ready for any occasion.</p>
+            </div>
+            
+       </div>
+
+      <div class="row px-3">
+         <div class="col-lg-6 s-crd d-flex flex-column justify-content-between gap-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2023/12/generel-medical.png" width="40px" alt="">
+                <h2 style="font-weight: 600;font-size: 1.5rem;">Bridal Package</h2>
+                <p>Elevate your wedding day glow with our exclusive Bridal Package, a curated blend of rejuvenating treatments designed to enhance your natural beauty and leave you radiant on your special day.</p>
+                
+            </div>
+
+      </div>
+
+
+
+       
+      
+     </div>
+      <div class="img-back-why">
+        <div class="trans-why"></div>
+        
+        
+      </div>
+
+    </div>
+
+
+
+
+
+       </div>
+    </div>
+
+
+
+
+
+
+
+
+    <!-- Celebrating Section -->
+
+     <div class="Ambulance " style="position: relative;">
+     <div class="content-ambo-celebrate" >
+       <h2 class="heading3">Celebrating Excellence in Aesthetic Care</h2>
+       <p>Our commitment to exceptional aesthetic care shines through every success story. Join our community and experience the excellence that sets us apart in the world of beauty and wellness.</p>
+
+       <div class="duration mt-5 pt-5 d-flex justify-content-evenly">
+       <div class="d-1">
+         <h2 style="font-weight: 800;font-size: 3rem;">200 <sup>+</sup> </h2>
+        <h5>Patients Treated</h5>
+       </div>
+       <div class="d-2">
+        <h2 style="font-weight: 800;font-size: 3rem;">4.5 <sup>+</sup> </h2>
+        <h5>Clients Rating</h5>
+       </div>
+       <div class="d-3">
+        <h2 style="font-weight: 800;font-size: 3rem;">200 <sup>+</sup> </h2>
+        <h5>Happy Clients</h5>
+       </div>
+       </div>
+       
+     </div>
+      <div class="img-back-celebrate">
+        <div class="trans-celebrate"></div>
+        
+        
+      </div>
+
+    </div>
+
+
+
+
+
+    <!-- Section More Details -->
+
+    <div class="container my-5 py-5 px-5">
+        <h2 style="font-weight: 800;padding-bottom: 1.5rem;"> <span style="color: #26E1B9;">MORE</span> DETAILS</h2>
+        <div class="row">
+
+
+            <div class="col-lg-3 text-center d-flex flex-column gap-4 justify-content-between crd-last">
+
+              <div class="icon-call" style="border: 1px solid #26E1B9; color: #26E1B9;">
+                <i class="bi fs-2 bi-telephone"></i>
+              </div>
+              <h4 style="font-weight: 800;"><span style="color: #26E1B9;">CALL</span> US</h4>
+              <p>+92 351 2276105 <br>+92 333 1184050</p>
+              
+
+            </div>
+            <div class="col-lg-3 text-center d-flex flex-column gap-4 justify-content-between crd-last">
+
+              <div class="icon-call" style="border: 1px solid #26E1B9; color: #26E1B9;">
+                <i class="bi fs-2 bi-envelope"></i>
+              </div>
+              <h4 style="font-weight: 800;"><span style="color: #26E1B9;">E</span>MAIL</h4>
+             <a class="nav-link" style="color: black !important;" href="https://mail.google.com/"> <p> cacislamabad@gmail.com</p></a>
+              
+
+            </div>
+             <div class="col-lg-3 text-center d-flex flex-column gap-4 justify-content-between crd-last">
+
+              <div class="icon-call" style="border: 1px solid #26E1B9; color: #26E1B9;">
+                <i class="bi fs-2 bi-geo-alt"></i>
+              </div>
+              <h4 style="font-weight: 800;"><span style="color: #26E1B9;">ADD</span>RESS</h4>
+              <p>Pak Plaza, 22 Service Road, Fazl e Haq Road, Blue Area, Islamabad</p>
+              
+
+            </div>
+
+
+
+
+            
+
+
+           
+
+           
+            <div class="col-lg-3 text-center d-flex flex-column gap-4 justify-content-between crd-last">
+
+              <div class="icon-call" style="border: 1px solid #26E1B9; color: #26E1B9;">
+                <i class="bi fs-2 bi-people"></i>
+              </div>
+              <h4 style="font-weight: 800;"><span style="color: #26E1B9;">SOCIAL</span> MEDIA</h4>
+              <p class="d-flex icons-last justify-content-evenly fs-3">
+                <a style="color: black;" href="https://www.facebook.com/"><i class="bi bi-facebook"></i></a>
+               <a style="color: black;" href="https://www.instagram.com/"> <i class="bi bi-instagram"></i></a>
+               <a style="color: black;" href="https://www.youtube.com/"> <i class="bi bi-youtube"></i> </a>
+              <a style="color: black;" href="https://www.tiktok.com/">  <i class="bi bi-tiktok"></i> </a>
+              </p>
+              
+
+            </div>
+
+
+           
+        </div>
+    </div>
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- Footer  -->
+
+
+   <div class="footer w-100 h-50 p-5 bg-info">
+      <div class="foot">
+        <div class="f-content">
+        <div class="row">
+
+          <div class="col-lg-3 px-5 py-3">
+            <img src="./LOGO CD.png" width="50%" alt="">
+            <p class="my-3">The Capital Diagnostic Centre (CDC) is a well-known diagnostic centre in the capital territory providing diagnostic facilities to national and international organizations for several years.</p>
+            <div class="icons d-flex gap-3 fs-4">
+
+              <div class="bi icons-f bi-facebook"></div>
+              <div class="bi icons-f bi-instagram"></div>
+              <div class="bi icons-f bi-youtube"></div>
+
+            </div>
+
+
+          </div>
+                 <div class="col-lg-3 px-5 py-3">
+            <h3 class="heading-f">Company</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li><p class="f-para">Home</p></li>
+              <li><a class="nav-link-foot" href="./About.html"><p class="f-para">About Us</p></a></li>
+              <li><p class="f-para">Services</p></li>
+            <li> <a class="nav-link-foot" href="./ConsultantClinic.html"><p class="f-para">Consultant Clinic</p></a></li>
+              <li><p class="f-para">Online Reports</p></li>
+              <li><p class="f-para">Portal</p></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 px-5 py-3">
+             <h3 class="heading-f">Services</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li><p class="f-para">Home Diagnostic Services</p></li>
+              <li><p class="f-para">Malaysia Approved Medical Center</p></li>
+              <li><p class="f-para">Organizational Medical Panel</p></li>
+               <li><a class="nav-link-foot" href="./cdcPharmacies.html"><p class="f-para">CDC Pharmacy</p></a></li>
+              
+            </ul>
+          </div>
+          <div class="col-lg-3 px-5 py-3">
+            <h3 class="heading-f">Head Office</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li class="d-flex gap-2"><div class="bi bi-geo-alt-fill"></div><p>Media Foundation Plaza, G-8 Markaz, Islamabad, Islamabad Capital Territory 44000, Pakistan</p></li>
+              <li class="d-flex gap-2"><i class="bi bi-envelope-fill"></i><p class="f-para">info@cdcn.net.pk</p></li>
+              <li class="d-flex gap-2"><i class="bi bi-telephone-fill"></i><p class="f-para">051 8354601-2</p></li>
+             
+              
+            </ul>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <div class="discription text-center">
+       <p> © 2025. All rights reserved. Designed by SHAN Technologies</p>
+      </div>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+
+  
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_KEY&callback=myMap"></script>
+       <script src="./javascript.js"></script>
+             <script>
+         
+ 
+ // Modal references
+    const loginModal = document.getElementById("loginModal");
+    const signupModal = document.getElementById("signupModal");
+
+    // Buttons
+    const openLogin = document.getElementById("openLogin");
+    const openSignup = document.getElementById("openSignup");
+    const closeLogin = document.getElementById("closeLogin");
+    const closeSignup = document.getElementById("closeSignup");
+
+    // Open modals
+    openLogin.onclick = () => loginModal.style.display = "block";
+    openSignup.onclick = () => signupModal.style.display = "block";
+
+    // Close modals
+    closeLogin.onclick = () => loginModal.style.display = "none";
+    closeSignup.onclick = () => signupModal.style.display = "none";
+
+    // Click outside to close
+    window.onclick = (e) => {
+      if (e.target === loginModal) loginModal.style.display = "none";
+      if (e.target === signupModal) signupModal.style.display = "none";
+    };
+
+    // Switch between modals
+    document.getElementById("switchToSignup").onclick = () => {
+      loginModal.style.display = "none";
+      signupModal.style.display = "block";
+    };
+    document.getElementById("switchToLogin").onclick = () => {
+      signupModal.style.display = "none";
+      loginModal.style.display = "block";
+    };
+
+       </script>
+</body>
+</html>

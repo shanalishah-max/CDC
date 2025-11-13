@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDC About</title>
+    <link rel="icon" type="image/x-icon" href="./Icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+       body{
+        background-color: #FBFFFF;
+        font-family:sans-serif;
+       }
+
+       /* Custom Navbar Styling */
+    .navbar {
+      background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);  
+    }
+
+ .tabs{
+      width: 100%;
+      position: sticky;
+    top: 1px;
+    top: -1px;
+    z-index: 9999;
+    }
+    
+
+    .navbar-brand{
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: lightblue !important;
+      letter-spacing: 1px;
+    }
+    .navbar-nav{
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+    
+
+    .nav-link {
+      color: lightblue !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-item{
+      padding: 0.5rem;
+     transition: all 0.3s;
+    }
+  
+
+     .nav-item:hover,
+    .nav-item.active {
+      color: white !important;
+       background: #00B0E9;
+       border-radius: 0.2rem;
+    }
+
+    .btn-custom {
+      background-color: #F82629;
+      color: white;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 0.5rem 1.25rem;
+      transition: 1s;
+    }
+
+    .btn-custom:hover {
+      background-color: #00B0E9;
+      
+      color: white;
+     
+    }
+    .cdc{
+      font-weight: 700;
+      font-size: 1rem;
+      margin: auto  0;
+      color: #F62628;
+      text-transform: uppercase;
+    }
+
+    .promise{
+       background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+      color: white;
+    }
+
+
+       
+        .cdc {
+            font-size: 1rem;
+            font-weight: bold;
+            color: #F82629;
+            /* text-shadow: 0 0 10px rgba(255, 94, 142, 0.7), 1px 1px 3px rgba(0,0,0,0.1); */
+            animation: pulseSway 2.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) infinite;
+        }
+
+ @keyframes pulseSway {
+            0%, 100% {
+                transform: scale(1) translateX(0) rotate(0deg);
+                opacity: 1;
+                color: #2e4965;
+            }
+            50% {
+                transform: scale(1.1) translateX(8px) rotate(1deg);
+                opacity: 0.9;
+                color: #F82629;
+            }
+            75% {
+                transform: scale(1.05) translateX(-8px) rotate(-1deg);
+                opacity: 0.95;
+                color: #3676B8;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .imgs{
+        background-image:url('https://static.vecteezy.com/system/resources/previews/042/231/604/non_2x/health-care-medical-science-with-icon-digital-technology-world-concept-modern-business-innovation-treatment-medicine-abstract-about-hi-tech-future-blue-background-and-medical-research-vector.jpg');
+        background-size: contain;
+        background-size: cover;
+        height: 830px;
+        background-repeat: no-repeat;
+        
+        
+  
+      }
+      .heading1,.heading2,.heading3{
+        font-size: 4rem;
+        font-weight: 700;
+        margin: 1rem 0;
+      }
+      .heading-f{
+        font-weight: 700;
+      }
+
+      .about,.about2,.about3{
+        color: #F82629;
+      }
+      .para1,.para2,.para3{
+        font-size: 1.2rem;
+      }
+      .button1{
+        background-color: #F82629;
+        border: none;
+        padding: 15px 35px;
+        transition: 0.5s;
+        
+      }
+      .button2{
+        background-color: #F82629;
+        border: none;
+        padding: 0px 15px;
+        transition: 1s;
+        
+      }
+      .button1:hover,.button2:hover{
+        background-color: #00B0E9;
+        transform: scale(1.05);
+      }
+      .button1 a,.button2 a{
+        text-decoration: none;
+        color: white;
+        font-weight: 600;
+
+      }
+      .img-back{
+        height: 50vh;
+        background-image: url(./about.webp) ;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        
+       
+      }
+      .trans{
+        position: absolute;
+        width: 100%;
+        height: 50vh;
+        background-color: rgba(0,0,0,0.5);
+
+      }
+
+      .section4{
+        height: 45vh;
+      }
+      .section3{
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+      }
+
+
+        .nav-link-foot{
+        color: lightblue;
+        transition: all 0.3s;
+      }
+      
+
+      .nav-link-foot:link {
+      text-decoration: none;
+      }
+
+     .nav-link-foot:visited {
+      text-decoration: none;
+      }
+
+      .nav-link-foot:hover {
+        text-decoration: underline;
+         color: red !important;
+        cursor: pointer;
+       }
+
+
+      .f-para{
+        transition: all 0.3s;
+      }
+
+      .f-para:hover{
+        color: red;
+        cursor: pointer;
+      }
+      .icons-f{
+        transition: all 0.3s;
+      }
+      .icons-f:hover{
+        color: red;
+        cursor: pointer;
+      }
+      .footer{
+         background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);  
+      color: lightblue;
+      }
+      .foot{
+        width: 70%;
+        margin: auto;
+      }
+     
+
+      .crd{
+        border-radius: 1rem;
+        box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+        transition: all 0.4s;
+      }
+      .crd:hover{
+        scale: 1.1;
+      }
+      .crd img{
+        border-radius: 1rem 1rem 0 0;
+      }
+
+      .crd{
+        height: 35rem;
+      }
+
+       .beauty-img{
+        
+        border-radius: 15px 0 15px 0;
+        transition: all 0.4s;
+      }
+
+      .beauty-img:hover{
+        border-radius: 0px 15px 0 15px;
+        scale: 1.05;
+      }
+
+
+    @media (max-width: 991px) {
+      .navbar-nav {
+        text-align: center;
+      }
+      .btn-custom {
+        margin-top: 10px;
+      }
+    }
+
+    .content-ambo{
+      position: absolute;
+      z-index: 999;
+      width: 40%;
+      top: 7rem;
+      left: 15rem;
+      color: white;
+    }
+
+    .map-container {
+            position: relative;
+            padding-bottom: 50.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            border-radius: 5px;
+        }
+        .map-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .ceo{
+             background: linear-gradient(90deg,#031930, #3676B8);
+             color: lightblue;
+             
+        }
+        .v-icon{
+            border: 1px solid #00B0E9;
+            padding: 1rem;
+        }
+ 
+
+        .v-crd{
+         box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;
+           padding: 3rem;
+        }
+
+
+
+     /* Modal background */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    /* Modal content */
+    .modal-content {
+      background: white;
+      width: 500px;
+      margin: 10% auto;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 0.3s;
+      position: relative;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Close button */
+    .close {
+      position: absolute;
+      right: 2rem;
+      top: 1.2rem;
+      font-size: 2rem;
+      color: #555;
+      cursor: pointer;
+      padding: 0 0.7rem;
+      border-radius: 1rem;
+      transition: all 0.4s;
+    }
+    .close:hover{
+      background: red;
+      color: white;
+    }
+
+    .m-heading {
+      text-align: left;
+      color: #222;
+      margin-bottom: 15px;
+      font-weight: 700;
+      
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    .modal-btn.submit {
+      background: #e60000;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .modal-btn.submit:hover {
+      background: #cc0000;
+    }
+
+    .modal-para {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .modal-para a {
+      color: #e60000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+
+   <!-- Navbar Start -->
+ <div class="w-100 tabs">
+   <nav class="navbar navbar-expand-lg navbar-dark d-flex justify-content-center align-items-center">
+    <div class="d-flex justify-content-between gap-5 align-items-center">
+      <a class="navbar-brand" href="./index.html"><img src="./LOGO CD.png" width="170px"   alt=""></a>
+      
+      </button>
+      <h3 class="cdc">Capital Diagnostic Centre</h3>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./ConsultantClinic.html">Consultant Clinic</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./CapitalAestheticClub.html">Capital Aesthetic Club</a>
+          </li>
+         
+          <li class="nav-item active">
+            <a class="nav-link" href="./About.html">About</a>
+          </li>
+
+
+           <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="navbarDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./branches.html">Branches</a></li>
+              <li><a class="dropdown-item" href="./contact.html">Contact Us</a></li>
+              <li><a class="dropdown-item" href="./cdcPharmacies.html">CDC Pharmacies</a></li>
+            
+            </ul>
+          </li>
+          <li class="ms-lg-3">
+            <button class="btn btn-danger button1" id="openSignup"> <a href="#">Sign Up</a></button>
+            <button class="btn btn-danger button1" id="openLogin"> <a href="#">Login</a></button>
+           
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+ </div>
+  <!-- Navbar End -->
+
+
+ <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeLogin">&times;</span>
+      <h2 class="m-heading">Login</h2>
+      <input class="modal-input"  type="email" placeholder="Email" required>
+      <input class="modal-input"  type="password" placeholder="Password" required>
+      <button class=" modal-btn submit">Login</button>
+      <p class="modal-para">Don't have an account? <a href="#" id="switchToSignup">Signup</a></p>
+    </div>
+  </div>
+
+  <!-- SIGNUP MODAL -->
+  <div id="signupModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeSignup">&times;</span>
+      <h2 class="m-heading">Signup</h2>
+      <input  class="modal-input" type="text" placeholder="Full Name" required>
+      <input class="modal-input"  type="email" placeholder="Email" required>
+      <input class="modal-input"  type="password" placeholder="Password" required>
+      <button class=" modal-btn submit">Signup</button>
+      <p class="modal-para">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+<!-- Section Consultant -->
+
+
+    <div class="Ambulance " style="position: relative;">
+     <div class="content-ambo" >
+       <h2 style="text-transform: uppercase;" class="heading3">About</h2>
+      <p class="hero-p" style="font-weight: 700;">Most Trusted and Reliable Diagnostic</p>
+      
+     </div>
+      <div class="img-back">
+        <div class="trans"></div>
+        
+        
+      </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- About Section -->
+
+    <div class="container my-5 py-5 px-5">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-lg-6">
+                <h5 style="color: #00B0E9; font-weight: 600;">About Us</h5>
+                <h2 style="font-weight: 600;">Capital Diagnostic Centre</h2>
+                <p style="text-align: justify;">Since 2007, CDC has been providing the best and state of the art diagnostic services to patients from all over the capital territory. Capital Diagnostic Centre is a name of quality and effectiveness that is passed to the patients it deals with. The quality and standards maintained by the CDC are matchless and it is the sole reason why our clients trust us. CDC’s main branch is located at an arm’s length from Poly Clinic, SHIFA International hospital, and PIMS hospital this diagnostic center is accredited in providing the best with its 13th branches network in the territory and also in KPK.</p>
+            </div>
+            <div class="col-lg-6">
+                 <img class="beauty-img" src="./about2.avif" width="100%" alt="">
+               
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="container my-5 py-5 px-5">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-lg-6">
+                 <img class="beauty-img" src="./about3.avif" width="100%" alt="">
+               
+            </div>
+
+            <div class="col-lg-6">
+                
+                <h2 style="font-weight: 600;">CDC Best Medical Laboratory in Pakistan</h2>
+                <p style="text-align: justify;">Medical is a burgeoning field, and CDC is well aware of this fact. The best part is the diagnostic procedures in RADIOLOGY, PATHOLOGY, CARDIOLOGY, NEUROLOGY, and biometric medical assessment that the CDC has acquired the latest and most advanced machinery to perform all kinds of medical testing, including MRI and CT scan. The CDC’s management aims to provide the best services to the people so that they get quality for a much lower cost. Capital Diagnostic Centre runs round the clock, and internal systems are in place to provide the patients with fast and immediate test results. Our team comprises highly qualified pathologists, radiologists, cardiologists, neurologists, and clinical consultants’ and therefore, we never let our patients down.</p>
+                <p style="text-align: justify;">Capital Diagnostic Centre has been appointed by the Malaysian government to fully examine the workers that are hired. Using the FWCMS our professionals fulfill all the medical-based requirements of the Malaysian government mandatory in nature. Making CDC your choice will get you the best services and 100% accurate results.</p>
+            </div>
+            
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- CEO Section -->
+
+    <div class="ceo my-5 py-5 ">
+        <div class="container my-5 py-5 px-5">
+
+
+
+
+            <div class="row justify-content-center align-items-center" >
+                <div class="col-lg-8">
+                    <h2 style="font-weight: 600;">Message From CEO</h2>
+                    <p style="text-align: justify;">CDC began its journey in the field of Medical Diagnostics Services with the Mission of Creating Centres of Excellence offering the Highest Quality of Medical Diagnostics Service with a Special Emphasis on Quality & Safety. In line with our mission, “Care with Courtesy, Compassion, and Competence”, we at CDC are equipped with the most advanced facilities in RADIOLOGY, LABORATORY, CARDIOLOGY, NEUROLOGY, HOME DIAGNOSTIC SERVICE and IMMIGRATION & PRE-EMPLOYMENT MEDICAL EXAMINATION all under one roof.</p>
+                    <p style="text-align: justify;">Today, Patients come to CDC expecting the best. It says a lot about the reputation that has been built over the years and the Expectation we need to live up to each time a Patient Approaches us. We achieve this by Procuring the Best Equipment which provides us the Confidence of correct Reporting to our Clinicians. The other Significant Advantage Available is the presence of complete range of Diagnostic Modalities under one roof because in many cases one test is not sufficient to make the Complete Diagnosis.</p>
+                    <p style="text-align: justify;">At the Corporate level we have a Professional Management team which takes care of the Development of the human resources. Our team of Dedicated Doctors, Paramedics, and Patient care executives provide you with the best services in a Compassionate Manner. We work in Synchronization with the referring Physicians to make sure that they get timely reports in the formats preferred by them so that they can carry out their job of treating the patients in the most efficient manner.</p>
+                    <p style="text-align: justify;">Our Mission is to have pan Pakistan presence and to become the most preferred Diagnostic Facility. With all our services, I am sure we will enable you to identify and recognize these Capabilities and Strengths when you or someone close to you, needs Healthcare par excellence. Our Vision Remains unchanged. We Aspire to create the best outcomes for our Patients everywhere. This Mean Patient</p>
+                </div>
+                <div class="col-lg-4 text-center d-flex flex-column gap-3">
+
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/chairman.jpg" width="100%" alt="">
+                    <h4 style="font-weight: 600;">Mr. Ahmad Khan (Chairman CDC)</h4>
+                    <p style="margin: 0; padding: 0;">ahmad_mra@yahoo.com</p>
+                </div>
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+              <div class="row justify-content-center align-items-center">
+                <div class="col-lg-4 text-center d-flex flex-column gap-3">
+
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/adm-msg.jpg" width="100%" alt="">
+                    <h4 style="font-weight: 600;">Mr. Saeed Ullah Jan Marwat</h4>
+                    <p style="margin: 0; padding: 0;">saeedjanmarwat@gmail.com</p>
+                </div>
+                <div class="col-lg-8">
+                    <h2 style="font-weight: 600;">Administrator Message</h2>
+                    <p style="text-align: justify;">With an objective to provide quality services and outcomes to the masses of the nation, CDC’s primary aim is to provide prompt, reliable, and efficient services to the patients coming to capital Diagnostic Centers. Our ability to perform esoteric tests using state-of-the-art technologies that help in quick and accurate diagnosis has helped us gain their trust.</p>
+                    <p style="text-align: justify;">CDC facilities are strongly committed to continual innovation in diagnostic & clinical services For the patients this means we always strive to provide access to the latest specialized clinical test. Our satisfaction is to satisfy the patient’s referrals and our clients on maximum.</p>
+                    <p>For the case we are continuously focused on:
+
+                ✓ Quality: exceptional quality delights our customers and is essential to customer growth and retention.​
+                ✓ Service: at CDC, service is not simply a concept. It’s how we develop and maintain customer loyalty. As we care because you matter.
+               ✓ Innovation: it is the driving force behind our long term growth.
+               ✓ Peak performance: our commitment is to prepare as individuals and as a corporation to do our best.</p>
+                    
+                </div>
+                
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <div class="row justify-content-center align-items-center">
+                
+                <div class="col-lg-8">
+                    <h2 style="font-weight: 600;">General Manager Message</h2>
+                    <p style="text-align: justify;">I feel immense pleasure to have you with us in connection with all related fields of diagnostics and consultancy services. We provide a clean environment, professional and welcoming staff, and accurate diagnostics at CDC.  We think that human life is very precious and CDC makes sure that through the best diagnostics it is preserved in its very form. We make sure that our mission under the auspice of CDC is achieved in a befitting manner.</p>
+                    
+                    
+                </div>
+                <div class="col-lg-4 text-center d-flex flex-column gap-3">
+
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/general-manager-msg.jpeg" width="100%" alt="">
+                    <h4 style="font-weight: 600;">Mr. Muhammad Shafique</h4>
+                    <p style="margin: 0; padding: 0;">diagnosticmrct@gmail.com</p>
+                </div>
+                
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- Vision Section -->
+
+
+    <div class="container my-5 py-5 px-5">
+        <h2 style="font-weight: 700;margin-bottom: 1.5rem;"> <span style="color: #00B0E9;"> Our</span> Vision</h2>
+
+
+
+        <div class="row mb-4">
+
+            <div class="col-lg-6 text-center v-crd gap-4 d-flex flex-column">
+                 <div class="v-icon"> <i style="color: #00B0E9;" class="bi fs-1 bi-lightbulb"></i></div>
+                <h3 style="font-weight: 600;">Vision</h3>
+                <p style="text-align: justify;">To make sure that the best and the most advanced medical diagnostic and healthcare services are provided with advanced and sophisticated equipment.</p>
+            </div>
+           
+            <div class="col-lg-6 text-center v-crd gap-4 d-flex flex-column">
+                 <div class="v-icon"> <i style="color: #00B0E9;" class="bi fs-1 bi-bluesky"></i></div>
+                <h3 style="font-weight: 600;">Mission</h3>
+                <p style="text-align: justify;">Creating a Pakistan where cost-effective diagnostic imaging, lab, and clinical services are provided to humanity. Complete health checkups and fast results to ensure that the community health stands with advanced healthcare providing nations of the world.</p>
+            </div>
+           
+
+
+        </div>
+
+
+
+
+        <div class="row">
+
+            <div class="col-lg-6 text-center v-crd gap-4 d-flex flex-column">
+                 <div class="v-icon"> <i style="color: #00B0E9;" class="bi fs-1 bi-gem"></i></div>
+                <h3 style="font-weight: 600;">Values</h3>
+                <p style="text-align: justify;">CDC is committed to providing quality services to the community to become one of the best and most advanced diagnostic Centre in Pakistan. Making the standard healthcare services available at a minimal cost to the patients is also the intention of the CDC. We never compromise on quality and are committed to excellence.</p>
+            </div>
+           
+            <div class="col-lg-6 text-center v-crd gap-4 d-flex flex-column">
+                 <div class="v-icon"> <i style="color: #00B0E9;" class="bi fs-1 bi-bluesky"></i></div>
+                <h3 style="font-weight: 600;">Quality</h3>
+                <p style="text-align: justify;">CDC is committed to providing quality services to the town. Our quality policy has been carefully devised to make sure that the services remain at the desired standard. Our computational equipment is always checked for accuracy. Our medical teams and professionals are highly qualified and they are put through a rigorous test before they are hired. The quality policy also includes turnaround time which is kept to a minimum. Capital Diagnostic Centre executes the quality policy in every field our quality and standard parameters services keep CDC as ISO 9000 certified.</p>
+            </div>
+           
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <!-- Footer  -->
+
+
+   <div class="footer w-100 h-50 p-5 bg-info">
+      <div class="foot">
+        <div class="f-content">
+        <div class="row">
+
+          <div class="col-lg-3 px-5 py-3">
+            <img src="./LOGO CD.png" width="50%" alt="">
+            <p class="my-3">The Capital Diagnostic Centre (CDC) is a well-known diagnostic centre in the capital territory providing diagnostic facilities to national and international organizations for several years.</p>
+            <div class="icons d-flex gap-3 fs-4">
+
+              <div class="bi icons-f bi-facebook"></div>
+              <div class="bi icons-f bi-instagram"></div>
+              <div class="bi icons-f bi-youtube"></div>
+
+            </div>
+
+
+          </div>
+                   <div class="col-lg-3 px-5 py-3">
+            <h3 class="heading-f">Company</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li><p class="f-para">Home</p></li>
+              <li><a class="nav-link-foot" href="./About.html"><p class="f-para">About Us</p></a></li>
+              <li><p class="f-para">Services</p></li>
+            <li> <a class="nav-link-foot" href="./ConsultantClinic.html"><p class="f-para">Consultant Clinic</p></a></li>
+              <li><p class="f-para">Online Reports</p></li>
+              <li><p class="f-para">Portal</p></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 px-5 py-3">
+             <h3 class="heading-f">Services</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li><p class="f-para">Home Diagnostic Services</p></li>
+              <li><p class="f-para">Malaysia Approved Medical Center</p></li>
+              <li><p class="f-para">Organizational Medical Panel</p></li>
+               <li><a class="nav-link-foot" href="./cdcPharmacies.html"><p class="f-para">CDC Pharmacy</p></a></li>
+              
+            </ul>
+          </div>
+          <div class="col-lg-3 px-5 py-3">
+            <h3 class="heading-f">Head Office</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li class="d-flex gap-2"><div class="bi bi-geo-alt-fill"></div><p>Media Foundation Plaza, G-8 Markaz, Islamabad, Islamabad Capital Territory 44000, Pakistan</p></li>
+              <li class="d-flex gap-2"><i class="bi bi-envelope-fill"></i><p class="f-para">info@cdcn.net.pk</p></li>
+              <li class="d-flex gap-2"><i class="bi bi-telephone-fill"></i><p class="f-para">051 8354601-2</p></li>
+             
+              
+            </ul>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <div class="discription text-center">
+      <p> © 2025. All rights reserved. Designed by SHAN Technologies</p>
+      </div>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+    
+
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_KEY&callback=myMap"></script>
+       <script src="./javascript.js"></script>
+             <script>
+         
+ 
+ // Modal references
+    const loginModal = document.getElementById("loginModal");
+    const signupModal = document.getElementById("signupModal");
+
+    // Buttons
+    const openLogin = document.getElementById("openLogin");
+    const openSignup = document.getElementById("openSignup");
+    const closeLogin = document.getElementById("closeLogin");
+    const closeSignup = document.getElementById("closeSignup");
+
+    // Open modals
+    openLogin.onclick = () => loginModal.style.display = "block";
+    openSignup.onclick = () => signupModal.style.display = "block";
+
+    // Close modals
+    closeLogin.onclick = () => loginModal.style.display = "none";
+    closeSignup.onclick = () => signupModal.style.display = "none";
+
+    // Click outside to close
+    window.onclick = (e) => {
+      if (e.target === loginModal) loginModal.style.display = "none";
+      if (e.target === signupModal) signupModal.style.display = "none";
+    };
+
+    // Switch between modals
+    document.getElementById("switchToSignup").onclick = () => {
+      loginModal.style.display = "none";
+      signupModal.style.display = "block";
+    };
+    document.getElementById("switchToLogin").onclick = () => {
+      signupModal.style.display = "none";
+      loginModal.style.display = "block";
+    };
+
+       </script>
+</body>
+</html>

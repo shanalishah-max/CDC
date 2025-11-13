@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDC Consultant Clinic</title>
+    <link rel="icon" type="image/x-icon" href="./Icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+       body{
+        background-color: #FBFFFF;
+        font-family:sans-serif;
+       }
+
+       /* Custom Navbar Styling */
+    .navbar {
+      background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);  
+    }
+
+
+  .tabs{
+      width: 100%;
+      position: sticky;
+    top: 1px;
+    top: -1px;
+    z-index: 9999;
+    }
+
+
+    .navbar-brand{
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: lightblue !important;
+      letter-spacing: 1px;
+    }
+    .navbar-nav{
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+    
+
+    .nav-link {
+      color: lightblue !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+ 
+ 
+    .nav-item{
+      padding: 0.5rem;
+     transition: all 0.3s;
+    }
+  
+
+     .nav-item:hover,
+    .nav-item.active {
+      color: white !important;
+       background: #00B0E9;
+       border-radius: 0.2rem;
+    }
+
+    .btn-custom {
+      background-color: #F82629;
+      color: white;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 0.5rem 1.25rem;
+      transition: 1s;
+    }
+
+    .btn-custom:hover {
+      background-color: #00B0E9;
+      
+      color: white;
+     
+    }
+    .cdc{
+      font-weight: 700;
+      font-size: 1rem;
+      margin: auto  0;
+      color: #F62628;
+      text-transform: uppercase;
+    }
+
+    .promise{
+       background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+      color: white;
+    }
+
+
+       
+        .cdc {
+            font-size: 1rem;
+            font-weight: bold;
+            color: #F82629;
+            /* text-shadow: 0 0 10px rgba(255, 94, 142, 0.7), 1px 1px 3px rgba(0,0,0,0.1); */
+            animation: pulseSway 2.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) infinite;
+        }
+
+ @keyframes pulseSway {
+            0%, 100% {
+                transform: scale(1) translateX(0) rotate(0deg);
+                opacity: 1;
+                color: #2e4965;
+            }
+            50% {
+                transform: scale(1.1) translateX(8px) rotate(1deg);
+                opacity: 0.9;
+                color: #F82629;
+            }
+            75% {
+                transform: scale(1.05) translateX(-8px) rotate(-1deg);
+                opacity: 0.95;
+                color: #3676B8;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .imgs{
+        background-image:url('https://static.vecteezy.com/system/resources/previews/042/231/604/non_2x/health-care-medical-science-with-icon-digital-technology-world-concept-modern-business-innovation-treatment-medicine-abstract-about-hi-tech-future-blue-background-and-medical-research-vector.jpg');
+        background-size: contain;
+        background-size: cover;
+        height: 830px;
+        background-repeat: no-repeat;
+        
+        
+  
+      }
+      .heading1,.heading2,.heading3{
+        font-size: 4rem;
+        font-weight: 700;
+        margin: 1rem 0;
+      }
+      .heading-f{
+        font-weight: 700;
+      }
+
+      .about,.about2,.about3{
+        color: #F82629;
+      }
+      .para1,.para2,.para3{
+        font-size: 1.2rem;
+      }
+      .button1{
+        background-color: #F82629;
+        border: none;
+        padding: 15px 35px;
+        transition: 0.5s;
+        
+      }
+      .button2{
+        background-color: #F82629;
+        border: none;
+        padding: 0px 15px;
+        transition: 1s;
+        
+      }
+      .button1:hover,.button2:hover{
+        background-color: #00B0E9;
+        transform: scale(1.05);
+      }
+      .button1 a,.button2 a{
+        text-decoration: none;
+        color: white;
+        font-weight: 600;
+
+      }
+
+      .hero-consultant{
+
+           background: linear-gradient(rgba(0,0,0,0.5)), url('./clinic.jpg');
+            background-size: cover;
+           background-position: center;
+            background-repeat: no-repeat;
+            height: 50vh;
+            color: white;
+            padding: 100px 20px;
+            text-align: left;
+            padding-top: 10rem;
+
+      }
+
+      .hero-content{
+          margin: 1rem 6rem;
+        }
+
+        .hero-h{
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-p{
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+        }
+
+
+      /* .img-back{
+        height: 50vh;
+        background-image: url(./clinic.jpg) ;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        
+       
+      }
+      .trans{
+        position: absolute;
+        width: 100%;
+        height: 50vh;
+        background-color: rgba(0,0,0,0.5);
+
+      } */
+
+      .section4{
+        height: 45vh;
+      }
+      .section3{
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+      }
+
+        .nav-link-foot{
+        color: lightblue;
+        transition: all 0.3s;
+      }
+      
+
+      .nav-link-foot:link {
+      text-decoration: none;
+      }
+
+     .nav-link-foot:visited {
+      text-decoration: none;
+      }
+
+      .nav-link-foot:hover {
+        text-decoration: underline;
+         color: red !important;
+        cursor: pointer;
+       }
+
+
+
+
+      .f-para{
+        transition: all 0.3s;
+      }
+
+      .f-para:hover{
+        color: red;
+        cursor: pointer;
+      }
+      .icons-f{
+        transition: all 0.3s;
+      }
+      .icons-f:hover{
+        color: red;
+        cursor: pointer;
+      }
+      .footer{
+         background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);  
+      color: lightblue;
+      }
+      .foot{
+        width: 70%;
+        margin: auto;
+      }
+     
+
+      .crd{
+        background: linear-gradient(90deg,#031930, #3676B8);
+        color: white;
+        border-radius: 1rem;
+        box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+        transition: all 0.4s;
+      }
+      .crd:hover{
+        scale: 1.1;
+      }
+      .crd img{
+        border-radius: 1rem 1rem 0 0;
+      }
+
+      .crd{
+        height: 35rem;
+      }
+
+
+    @media (max-width: 991px) {
+      .navbar-nav {
+        text-align: center;
+      }
+      .btn-custom {
+        margin-top: 10px;
+      }
+    }
+
+    .content-ambo{
+      position: absolute;
+      z-index: 999;
+      width: 60%;
+      top: 7rem;
+      left: 15rem;
+      color: white;
+    }
+
+  /* Modal background */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    /* Modal content */
+    .modal-content {
+      background: white;
+      width: 500px;
+      margin: 10% auto;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 0.3s;
+      position: relative;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Close button */
+    .close {
+      position: absolute;
+      right: 2rem;
+      top: 1.2rem;
+      font-size: 2rem;
+      color: #555;
+      cursor: pointer;
+      padding: 0 0.7rem;
+      border-radius: 1rem;
+      transition: all 0.4s;
+    }
+    .close:hover{
+      background: red;
+      color: white;
+    }
+
+    .m-heading {
+      text-align: left;
+      color: #222;
+      margin-bottom: 15px;
+      font-weight: 700;
+      
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    .modal-btn.submit {
+      background: #e60000;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .modal-btn.submit:hover {
+      background: #cc0000;
+    }
+
+    .modal-para {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .modal-para a {
+      color: #e60000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+
+    
+   <!-- Navbar Start -->
+ <div class="w-100 tabs">
+   <nav class="navbar navbar-expand-lg navbar-dark d-flex justify-content-center align-items-center">
+    <div class="d-flex justify-content-between gap-5 align-items-center">
+      <a class="navbar-brand" href="./index.html"><img src="./LOGO CD.png" width="170px"   alt=""></a>
+      
+      </button>
+      <h3 class="cdc">Capital Diagnostic Centre</h3>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item active">
+            <a class="nav-link" href="./ConsultantClinic.html">Consultant Clinic</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./CapitalAestheticClub.html">Capital Aesthetic Club</a>
+          </li>
+         
+          <li class="nav-item">
+            <a class="nav-link" href="./About.html">About</a>
+          </li>
+
+
+           <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="navbarDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./branches.html">Branches</a></li>
+              <li><a class="dropdown-item" href="./contact.html">Contact Us</a></li>
+              <li><a class="dropdown-item" href="./cdcPharmacies.html">CDC Pharmacies</a></li>
+            
+            </ul>
+          </li>
+          <li class="ms-lg-3">
+            <button class="btn btn-danger button1" id="openSignup"> <a href="#">Sign Up</a></button>
+            <button class="btn btn-danger button1" id="openLogin"> <a href="#">Login</a></button>
+           
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+ </div>
+  <!-- Navbar End -->
+
+
+
+
+
+ <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeLogin">&times;</span>
+      <h2 class="m-heading">Login</h2>
+      <input class="modal-input"  type="email" placeholder="Email" required>
+      <input class="modal-input"  type="password" placeholder="Password" required>
+      <button class=" modal-btn submit">Login</button>
+      <p class="modal-para">Don't have an account? <a href="#" id="switchToSignup">Signup</a></p>
+    </div>
+  </div>
+
+  <!-- SIGNUP MODAL -->
+  <div id="signupModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeSignup">&times;</span>
+      <h2 class="m-heading">Signup</h2>
+      <input  class="modal-input" type="text" placeholder="Full Name" required>
+      <input class="modal-input"  type="email" placeholder="Email" required>
+      <input class="modal-input"  type="password" placeholder="Password" required>
+      <button class=" modal-btn submit">Signup</button>
+      <p class="modal-para">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+ <!-- Hero Section  -->
+
+    <section class="hero-consultant">
+        <div class="hero-content">
+          
+        <h2 class="hero-h" style="font-weight: 700; font-size: 3rem;text-transform: uppercase;">Capital Consultant Clinic</h2>
+        <p class="hero-p">Most Trusted and Reliable Diagnostic</p>
+       
+        </div>
+    </section>
+
+
+
+
+
+
+<!-- Section Consultant -->
+
+<!-- 
+    <div class="Ambulance " style="position: relative;">
+     <div class="content-ambo" >
+       <h2 style="text-transform: uppercase;" class="heading3">Capital Consultant Clinic</h2>
+        <ul style="list-style: none; padding: 0; display: flex;gap: 1rem;">
+              <p class="my-5"> <li class="nav-i"><a  class="nav-l" href="./index.html">Home</a></li> <i class="bi bi-chevron-double-right"></i>  <li class="nav-i"><a class="nav-l" href="./ConsultantClinic.html">Consultant Clinic</a></li> </p>
+        </ul>
+      
+     </div>
+      <div class="img-back">
+        <div class="trans"></div>
+        
+        
+      </div>
+
+    </div> -->
+
+
+
+
+    <!-- Section C-content -->
+
+    <div class="container px-3 py-5 my-5">
+        <div class="row justify-content-center align-items-center gap-5">
+            <div class="col-lg-3">
+                <img src="https://cdc.net.pk/wp-content/uploads/2022/08/CAPITAL-CONSULTANT-CLINIC-logo.jpeg" width="100%" alt="">
+            </div>
+            <div class="col-lg-8">
+                <p>Capital Consultant Clinic is an Initiative of Capital Diagnostic Centre, the most valuable and appreciable approach in medical services. CDC Clinic have a lot of Professors, Consultant Doctors available for the Clinical Consultancy, 6 days a week in all our Branches Network.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Section C-Cards -->
+
+    <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/anesthetics.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Anesthetist</h3>
+                        <p>Our anesthetists carefully examine the anesthetic medications to dull pain from the body.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/04/endocrinologist-examining-throat-young-woman-clinic-women-with-thyroid-gland-test-endocrinology-hormones-treatment-inflammation-sore-throat-2048x1365.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Allergy Specialist</h3>
+                        <p>The allergy specialist provided me with a comprehensive treatment plan to manage my allergic reactions.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/cardiac-specialist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Cardiac Specialist</h3>
+                        <p>We have specialized doctors to detect and treat cardiac, vascular, pulmonary, and infectious disorders.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/urologist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Urologist</h3>
+                        <p>We have highly skilled urologists to treat your Urinary tract problems in both male and female.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/sonologist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Sonologist</h3>
+                        <p>Our sonologists are experts at creating diagnostic images and scans using ultrasonic imaging technology.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/speech-therapist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Speech Therapist</h3>
+                        <p>We have expert speech therapist to treat the speech disorders and communication problems.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/05/1000_F_168478838_qa5cHsJrNaRuGzkNtZChUPmU9OCDl3CS.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Rheumatologist</h3>
+                        <p>A rheumatologist is an internist or pediatrician who received further training in the diagnosis (detection) and treatment...</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/05/1000_F_588733505_EexmNFLpK1gzT5kKxg9xbMjdymSyjmug.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Rehabilitation Specialist</h3>
+                        <p>A rehabilitation specialist assists people with mental or physical disabilities...</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/10/radiologist-new.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Radiologist</h3>
+                        <p>We have the best and most experienced Radiologists in medical imaging and Ultrasounds.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/pulmonologist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Pulmonologist</h3>
+                        <p>Our specialized pulmonologists are available to treat your respiratory tract illness and diseases.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/physiotherapist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Physiotherapist</h3>
+                        <p>Our physiotherapists have specialized training in the treatment of various ailments.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/pedetrician.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Pediatrician</h3>
+                        <p>We provide vaccinations, immunizations, and counseling to newborns and new mothers.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/pathoologist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Pathologist</h3>
+                        <p>At the CDC, pathologists will be available to examine body parts and bodily tissues in disease.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/05/female-doctor-examining-patient_1170-2113.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Pain Physician</h3>
+                        <p>Pain management is an aspect of medicine and health care involving relief of pain...</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/05/surgeon-picking-up-surgical-tool-from-tray-surgeon-is-preparing-surgery-operating-room-he-is-hospital-2048x1365.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Paeds Surgeon</h3>
+                        <p>Pediatric surgery is a subspecialty of surgery involving the surgery of fetuses, infants, children, adolescents, and young adults</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/orrthopedic.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Orthopedic</h3>
+                        <p>CDC offers one of the best and most experienced orthopaedic doctors in Islamabad.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/neuro-surgeon.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Neuro Surgeon</h3>
+                        <p>We have highly skilled neurosurgeons with a focus on vascular, peripheral, brain.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/neurophysician.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Neuro Physician</h3>
+                        <p>You can consult with our expert neurosurgeons to diagnose conditions in your brain.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/gynecologists.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Gynecologist</h3>
+                        <p>We have gynecologists trained to treat illnesses affecting the female reproductive system.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/04/different-doctors-doing-surgical-procedure-patient-2048x1365.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">General Surgeon</h3>
+                        <p>General surgeons are doctors who specialize in surgical procedures. Surgery is any procedure...</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/04/set-emotions-wooden-hair-room-background-2048x1365.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">General Practitioner</h3>
+                        <p>In the medical profession, a general practitioner (GP) or family physician is a physician...</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/04/back-view-man-patient-wearing-performant-brainwave-scanning-headset-sitting-neurological-research-laboratory-while-medical-researcher-adjusting-it-examining-nervous-system-typing-tablet-2048x1365.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Neurologist</h3>
+                        <p>Neurologists are specialists who treat diseases of the brain and spinal cord, peripheral nerves and muscles.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/10/doc-2048x1365.webp" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Medical Specialist</h3>
+                        <p>You can visit any time for a regular check to our highly qualified medical specialists.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/consultant-imaging-technologist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Imaging Consultant</h3>
+                        <p>We have experts who can analyze and interpret bone scans, MRIs, PET scans, and CT scans.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+     <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/gestroenterologists.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Gastroenterologist</h3>
+                        <p>We have gastroenterologist who are qualified to identify and address issues with your liver.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/04/endocrinologist-examining-throat-young-woman-clinic-women-with-thyroid-gland-test-endocrinology-hormones-treatment-inflammation-sore-throat-1-2048x1365.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Endocrinologist</h3>
+                        <p>Endocrinologists are medical doctors who specialize in diagnosing and treating health conditions...</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/ent-specialist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">E.N.T Specialist</h3>
+                        <p>Our highly skilled ENT specialist can help you cure diseases of the ear, nose, and throat.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/dermatologists.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Dermatology</h3>
+                        <p>Our dermatologists are specializes in conditions involving the skin, hair, and nails.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/dental-surgeon.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Dental Surgeon</h3>
+                        <p>Our dental experts are available to remove easy and difficult teeth, including wisdom teeth.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/04/candid-shot-young-man-glasses-talking-about-his-problems-during-psychological-therapy-session-sitting-coach-while-mature-female-psychologist-with-copybook-listening-him-making-notes-2048x1365.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Clinical Psychologist</h3>
+                        <p>Clinical psychologists are expert in providing psychotherapy, and generally train within four primary theoretical</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-5 px-1">
+        <div class="row">
+            <div class="col-lg-4">
+
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/04/medium-shot-doctor-showing-results-patient.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Clinical Nutrition and Lactation</h3>
+                        <p>a dietitian who has responsibility for diagnosing and treating nutritional problems, using...</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2023/04/medium-shot-man-helping-patient-physiotherapy-2048x1365.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">chiropractor</h3>
+                        <p>A chiropractor is a health care professional focused on the diagnosis and treatment</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="crd">
+                    <img src="https://cdc.net.pk/wp-content/uploads/2022/08/vaccinologist.jpg" width="100%" alt="">
+                    <div class="crd-content text-center p-5">
+                        <h3 style="font-weight: 700;">Center For Vaccines And Immunity</h3>
+                        <p>Our vaccine specialists can deploye vaccines.</p>
+                        <button class="btn btn-danger mx-auto button2 d-flex justify-content-center align-items-center"> <a href="#">View More </a><i class="bi bi-arrow-right-short fs-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- Footer  -->
+
+
+   <div class="footer w-100 h-50 p-5 bg-info">
+      <div class="foot">
+        <div class="f-content">
+        <div class="row">
+
+          <div class="col-lg-3 px-5 py-3">
+            <img src="./LOGO CD.png" width="50%" alt="">
+            <p class="my-3">The Capital Diagnostic Centre (CDC) is a well-known diagnostic centre in the capital territory providing diagnostic facilities to national and international organizations for several years.</p>
+            <div class="icons d-flex gap-3 fs-4">
+
+              <div class="bi icons-f bi-facebook"></div>
+              <div class="bi icons-f bi-instagram"></div>
+              <div class="bi icons-f bi-youtube"></div>
+
+            </div>
+
+
+          </div>
+                  <div class="col-lg-3 px-5 py-3">
+            <h3 class="heading-f">Company</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li><p class="f-para">Home</p></li>
+              <li><a class="nav-link-foot" href="./About.html"><p class="f-para">About Us</p></a></li>
+              <li><p class="f-para">Services</p></li>
+            <li> <a class="nav-link-foot" href="./ConsultantClinic.html"><p class="f-para">Consultant Clinic</p></a></li>
+              <li><p class="f-para">Online Reports</p></li>
+              <li><p class="f-para">Portal</p></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 px-5 py-3">
+             <h3 class="heading-f">Services</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li><p class="f-para">Home Diagnostic Services</p></li>
+              <li><p class="f-para">Malaysia Approved Medical Center</p></li>
+              <li><p class="f-para">Organizational Medical Panel</p></li>
+               <li><a class="nav-link-foot" href="./cdcPharmacies.html"><p class="f-para">CDC Pharmacy</p></a></li>
+              
+            </ul>
+          </div>
+          <div class="col-lg-3 px-5 py-3">
+            <h3 class="heading-f">Head Office</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li class="d-flex gap-2"><div class="bi bi-geo-alt-fill"></div><p>Media Foundation Plaza, G-8 Markaz, Islamabad, Islamabad Capital Territory 44000, Pakistan</p></li>
+              <li class="d-flex gap-2"><i class="bi bi-envelope-fill"></i><p class="f-para">info@cdcn.net.pk</p></li>
+              <li class="d-flex gap-2"><i class="bi bi-telephone-fill"></i><p class="f-para">051 8354601-2</p></li>
+             
+              
+            </ul>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <div class="discription text-center">
+           <p> © 2025. All rights reserved. Designed by SHAN Technologies</p>
+      </div>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_KEY&callback=myMap"></script>
+       <script src="./javascript.js"></script>
+             <script>
+         
+ 
+ // Modal references
+    const loginModal = document.getElementById("loginModal");
+    const signupModal = document.getElementById("signupModal");
+
+    // Buttons
+    const openLogin = document.getElementById("openLogin");
+    const openSignup = document.getElementById("openSignup");
+    const closeLogin = document.getElementById("closeLogin");
+    const closeSignup = document.getElementById("closeSignup");
+
+    // Open modals
+    openLogin.onclick = () => loginModal.style.display = "block";
+    openSignup.onclick = () => signupModal.style.display = "block";
+
+    // Close modals
+    closeLogin.onclick = () => loginModal.style.display = "none";
+    closeSignup.onclick = () => signupModal.style.display = "none";
+
+    // Click outside to close
+    window.onclick = (e) => {
+      if (e.target === loginModal) loginModal.style.display = "none";
+      if (e.target === signupModal) signupModal.style.display = "none";
+    };
+
+    // Switch between modals
+    document.getElementById("switchToSignup").onclick = () => {
+      loginModal.style.display = "none";
+      signupModal.style.display = "block";
+    };
+    document.getElementById("switchToLogin").onclick = () => {
+      signupModal.style.display = "none";
+      loginModal.style.display = "block";
+    };
+
+       </script>
+</body>
+</html>

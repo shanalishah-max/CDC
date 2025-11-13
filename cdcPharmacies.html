@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDC Pharmacies</title>
+    <link rel="icon" type="image/x-icon" href="./Icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+       body{
+        background-color: #FBFFFF;
+        font-family:sans-serif;
+       }
+
+       /* Custom Navbar Styling */
+    .navbar {
+      background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);  
+    }
+
+
+   .tabs{
+      width: 100%;
+      position: sticky;
+    top: 1px;
+    top: -1px;
+    z-index: 9999;
+    }
+
+    .navbar-brand{
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: lightblue !important;
+      letter-spacing: 1px;
+    }
+    .navbar-nav{
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+    
+
+    .nav-link {
+      color: lightblue !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+  
+
+
+    .nav-item{
+      padding: 0.5rem;
+     transition: all 0.3s;
+    }
+
+
+     .nav-item:hover,
+    .nav-item.active {
+      color: white !important;
+       background: #00B0E9;
+       border-radius: 0.2rem;
+    }
+
+
+
+    
+         .button1{
+        background-color: #F82629;
+        border: none;
+        padding: 15px 35px;
+        transition: 0.5s;
+        
+      }
+
+      .button1:hover,.button2:hover{
+        background-color: #00B0E9;
+        transform: scale(1.05);
+      }
+      .button1 a,.button2 a{
+        text-decoration: none;
+        color: white;
+        font-weight: 600;
+
+      }
+
+
+    .btn-custom {
+      background-color: #F82629;
+      color: white;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 0.5rem 1.25rem;
+      transition: 1s;
+    }
+
+    .btn-custom:hover {
+      background-color: #00B0E9;
+      
+      color: white;
+     
+    }
+    .cdc{
+      font-weight: 700;
+      font-size: 1rem;
+      margin: auto  0;
+      color: #F62628;
+      text-transform: uppercase;
+    }
+
+    .promise{
+       background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+      color: white;
+    }
+
+
+       
+        .cdc {
+            font-size: 1rem;
+            font-weight: bold;
+            color: #F82629;
+            /* text-shadow: 0 0 10px rgba(255, 94, 142, 0.7), 1px 1px 3px rgba(0,0,0,0.1); */
+            animation: pulseSway 2.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) infinite;
+        }
+
+ @keyframes pulseSway {
+            0%, 100% {
+                transform: scale(1) translateX(0) rotate(0deg);
+                opacity: 1;
+                color: #2e4965;
+            }
+            50% {
+                transform: scale(1.1) translateX(8px) rotate(1deg);
+                opacity: 0.9;
+                color: #F82629;
+            }
+            75% {
+                transform: scale(1.05) translateX(-8px) rotate(-1deg);
+                opacity: 0.95;
+                color: #3676B8;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .imgs{
+        background-image:url('https://static.vecteezy.com/system/resources/previews/042/231/604/non_2x/health-care-medical-science-with-icon-digital-technology-world-concept-modern-business-innovation-treatment-medicine-abstract-about-hi-tech-future-blue-background-and-medical-research-vector.jpg');
+        background-size: contain;
+        background-size: cover;
+        height: 830px;
+        background-repeat: no-repeat;
+        
+        
+  
+      }
+      .heading1,.heading2,.heading3{
+        font-size: 4rem;
+        font-weight: 700;
+        margin: 1rem 0;
+      }
+      .heading-f{
+        font-weight: 700;
+      }
+
+      .about,.about2,.about3{
+        color: #F82629;
+      }
+      .para1,.para2,.para3{
+        font-size: 1.2rem;
+      }
+      .button1{
+        background-color: #F82629;
+        border: none;
+        padding: 15px 35px;
+        transition: 1s;
+        
+      }
+      .button2{
+        background-color: #F82629;
+        border: none;
+        padding: 0px 15px;
+        transition: 1s;
+        
+      }
+      .button1:hover,.button2:hover{
+        background-color: #00B0E9;
+        transform: scale(1.05);
+      }
+      .button1 a,.button2 a{
+        text-decoration: none;
+        color: white;
+        font-weight: 600;
+
+      }
+      .img-back{
+        height: 50vh;
+        background-image: url(./pharmacy1.jpg) ;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        
+       
+      }
+      .trans{
+        position: absolute;
+        width: 100%;
+        height: 50vh;
+        background-color: rgba(0,0,0,0.5);
+
+      }
+
+      .section4{
+        height: 45vh;
+      }
+      .section3{
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+      }
+
+      .nav-link-foot{
+        color: lightblue;
+        transition: all 0.3s;
+      }
+      
+
+      .nav-link-foot:link {
+      text-decoration: none;
+      }
+
+     .nav-link-foot:visited {
+      text-decoration: none;
+      }
+
+      .nav-link-foot:hover {
+        text-decoration: underline;
+         color: red !important;
+        cursor: pointer;
+       }
+
+    
+
+
+      .f-para{
+        transition: all 0.3s;
+      }
+
+      .f-para:hover{
+        color: red;
+        cursor: pointer;
+      }
+      .icons-f{
+        transition: all 0.3s;
+      }
+      .icons-f:hover{
+        color: red;
+        cursor: pointer;
+      }
+      .footer{
+         background: linear-gradient(90deg,#031930, #3676B8);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);  
+      color: lightblue;
+      }
+      .foot{
+        width: 70%;
+        margin: auto;
+      }
+     
+
+      .crd{
+        border-radius: 1rem;
+        box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+        transition: all 0.4s;
+      }
+      .crd:hover{
+        scale: 1.1;
+      }
+      .crd img{
+        border-radius: 1rem 1rem 0 0;
+      }
+
+      .crd{
+        height: 35rem;
+      }
+
+       .beauty-img{
+        
+        border-radius: 15px 0 15px 0;
+        transition: all 0.4s;
+      }
+
+      .beauty-img:hover{
+        border-radius: 0px 15px 0 15px;
+        scale: 1.05;
+      }
+
+
+    @media (max-width: 991px) {
+      .navbar-nav {
+        text-align: center;
+      }
+      .btn-custom {
+        margin-top: 10px;
+      }
+    }
+
+    .content-ambo{
+      position: absolute;
+      z-index: 999;
+      width: 40%;
+      top: 7rem;
+      left: 15rem;
+      color: white;
+    }
+
+    .map-container {
+            position: relative;
+            padding-bottom: 50.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            border-radius: 5px;
+        }
+        .map-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .ceo{
+             background: linear-gradient(90deg,#031930, #3676B8);
+             color: lightblue;
+             
+        }
+        .v-icon{
+            border: 1px solid #00B0E9;
+            padding: 1rem;
+        }
+ 
+
+        .v-crd{
+         box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;
+           padding: 3rem;
+        }
+
+
+
+
+
+
+
+
+
+
+        .faq-section {
+      max-width: 700px;
+      margin: 60px auto;
+      background: #3676B8;
+      border-radius: 10px;
+      padding: 30px 40px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+    .faq-section h2 {
+      font-weight: 700;
+      color: white;
+      margin-bottom: 25px;
+    }
+    .accordion-button {
+      font-weight: 600;
+      font-size: 1.05rem;
+      background-color: #f8f9fc;
+      color: #1a1a1a;
+      transition: all 0.3s ease;
+    }
+    .accordion-button:not(.collapsed) {
+     background: linear-gradient(90deg,#031930, #3676B8);
+      color: #fff;
+      box-shadow: none;
+    }
+    .accordion-button:focus {
+      box-shadow: none;
+      border-color: transparent;
+    }
+    .accordion-body {
+      font-size: 0.95rem;
+      color: #444;
+      background-color: #fff;
+      padding: 20px;
+    }
+
+
+
+  /* Modal background */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    /* Modal content */
+    .modal-content {
+      background: white;
+      width: 500px;
+      margin: 10% auto;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 0.3s;
+      position: relative;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Close button */
+    .close {
+      position: absolute;
+      right: 2rem;
+      top: 1.2rem;
+      font-size: 2rem;
+      color: #555;
+      cursor: pointer;
+      padding: 0 0.7rem;
+      border-radius: 1rem;
+      transition: all 0.4s;
+    }
+    .close:hover{
+      background: red;
+      color: white;
+    }
+
+    .m-heading {
+      text-align: left;
+      color: #222;
+      margin-bottom: 15px;
+      font-weight: 700;
+      
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    .modal-btn.submit {
+      background: #e60000;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .modal-btn.submit:hover {
+      background: #cc0000;
+    }
+
+    .modal-para {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .modal-para a {
+      color: #e60000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+
+    
+ <!-- Navbar Start -->
+ <div class="w-100 tabs">
+   <nav class="navbar navbar-expand-lg navbar-dark d-flex justify-content-center align-items-center">
+    <div class="d-flex justify-content-between gap-5 align-items-center">
+      <a class="navbar-brand" href="./index.html"><img src="./LOGO CD.png" width="170px"   alt=""></a>
+      
+      </button>
+      <h3 class="cdc">Capital Diagnostic Centre</h3>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./ConsultantClinic.html">Consultant Clinic</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./CapitalAestheticClub.html">Capital Aesthetic Club</a>
+          </li>
+         
+          <li class="nav-item">
+            <a class="nav-link" href="./About.html">About</a>
+          </li>
+
+
+           <li class="nav-item dropdown active">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="navbarDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./branches.html">Branches</a></li>
+              <li><a class="dropdown-item" href="./contact.html">Contact Us</a></li>
+              <li><a class="dropdown-item active" href="./cdcPharmacies.html">CDC Pharmacies</a></li>
+            
+            </ul>
+          </li>
+          <li class="ms-lg-3">
+            <button class="btn btn-danger button1" id="openSignup"> <a href="#">Sign Up</a></button>
+            <button class="btn btn-danger button1" id="openLogin"> <a href="#">Login</a></button>
+           
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+ </div>
+  <!-- Navbar End -->
+
+
+
+ <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeLogin">&times;</span>
+      <h2 class="m-heading">Login</h2>
+      <input class="modal-input"  type="email" placeholder="Email" required>
+      <input class="modal-input"  type="password" placeholder="Password" required>
+      <button class=" modal-btn submit">Login</button>
+      <p class="modal-para">Don't have an account? <a href="#" id="switchToSignup">Signup</a></p>
+    </div>
+  </div>
+
+  <!-- SIGNUP MODAL -->
+  <div id="signupModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeSignup">&times;</span>
+      <h2 class="m-heading">Signup</h2>
+      <input  class="modal-input" type="text" placeholder="Full Name" required>
+      <input class="modal-input"  type="email" placeholder="Email" required>
+      <input class="modal-input"  type="password" placeholder="Password" required>
+      <button class=" modal-btn submit">Signup</button>
+      <p class="modal-para">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+<!-- Section Consultant -->
+
+
+    <div class="Ambulance " style="position: relative;">
+     <div class="content-ambo" >
+       <h2 style="text-transform: uppercase;" class="heading3">CDC Pharmacies</h2>
+       <p class="hero-p" style="font-weight: 700;">Most Trusted and Reliable Diagnostic</p>
+      
+     </div>
+      <div class="img-back">
+        <div class="trans"></div>
+        
+        
+      </div>
+
+    </div>
+
+
+    <!-- CDC pharmacy -->
+
+    <div class="container my-5 py-5 px-5">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2 style="font-weight: 600;">CDC Pharmacy I/10 Markaz Branch</h2>
+                <img src="./pharmacy2.jpeg" width="100%" alt="">
+                <p style="text-align: justify;">CDC pharmacy team comprises a licensed pharmacist and highly trained pharmacy technicians to manage your health prescriptions and provide guidance to improve your health.</p>
+                <p style="text-align: justify;">Capital Diagnostic Centre Pharmacy offers more than just medicine. Capital Diagnostic Centre Pharmacy is the one-stop for all your pharmaceutical needs. CDC Pharmacy is now offering medicine delivery services. Buy medicines online and pay cash on delivery.</p>
+                <p style="text-align: justify;">Now receive your medicines at the comfort of your home just by dialing our number or fill the form. We will deliver your medicines to your home on the same day.</p>
+                <p style="text-align: justify;">CDC pharmacy is providing the best pharmaceutical services that are actually cost-effective.</p>
+               
+                 <h5 style="font-weight: 600;">CDC pharmacy contact number : 051-2340466 </h5> 
+               
+            </div>
+            <div class="col-lg-6">
+
+
+
+
+                 <div class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="accordion" id="faqAccordion">
+
+      <!-- Question 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            Where Is CDC Located?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+          data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            CDC has several branches. Its main branch is located in G-8 Markaz, Islamabad. It has a branch network in Islamabad, Rawalpindi, Wah Cantt, and Mardan.
+          </div>
+        </div>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            What Are The Services Offered By CDC?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+          data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+           We provide the following services Capital Consultant Clinic Pre Employment Medical Examination Overseas Recruitment Medical Fitness Health Insurance Examination Free Medical For Social Contribution
+          </div>
+        </div>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            How Can I Book An Appointment?
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+          data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Diagnostic Services 0323-5159616 Capital Consultant Clinic 0311-5159616 Work Visa Medical Services 051-8354601 CDC Pharmacy 051-2340466 For Any Queries 051-8354601-2 or 0315-5159616
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- Footer  -->
+
+
+   <div class="footer w-100 h-50 p-5 bg-info">
+      <div class="foot">
+        <div class="f-content">
+        <div class="row">
+
+          <div class="col-lg-3 px-5 py-3">
+            <img src="./LOGO CD.png" width="50%" alt="">
+            <p class="my-3">The Capital Diagnostic Centre (CDC) is a well-known diagnostic centre in the capital territory providing diagnostic facilities to national and international organizations for several years.</p>
+            <div class="icons d-flex gap-3 fs-4">
+
+              <div class="bi icons-f bi-facebook"></div>
+              <div class="bi icons-f bi-instagram"></div>
+              <div class="bi icons-f bi-youtube"></div>
+
+            </div>
+
+
+          </div>
+          <div class="col-lg-3 px-5 py-3">
+            <h3 class="heading-f">Company</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li><p class="f-para">Home</p></li>
+              <li><a class="nav-link-foot" href="./About.html"><p class="f-para">About Us</p></a></li>
+              <li><p class="f-para">Services</p></li>
+            <li> <a class="nav-link-foot" href="./ConsultantClinic.html"><p class="f-para">Consultant Clinic</p></a></li>
+              <li><p class="f-para">Online Reports</p></li>
+              <li><p class="f-para">Portal</p></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 px-5 py-3">
+             <h3 class="heading-f">Services</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li><p class="f-para">Home Diagnostic Services</p></li>
+              <li><p class="f-para">Malaysia Approved Medical Center</p></li>
+              <li><p class="f-para">Organizational Medical Panel</p></li>
+               <li><a class="nav-link-foot" href="./cdcPharmacies.html"><p class="f-para">CDC Pharmacy</p></a></li>
+              
+            </ul>
+          </div>
+          <div class="col-lg-3 px-5 py-3">
+            <h3 class="heading-f">Head Office</h3>
+            <ul style="list-style: none;padding: 0;">
+              <li class="d-flex gap-2"><div class="bi bi-geo-alt-fill"></div><p>Media Foundation Plaza, G-8 Markaz, Islamabad, Islamabad Capital Territory 44000, Pakistan</p></li>
+              <li class="d-flex gap-2"><i class="bi bi-envelope-fill"></i><p class="f-para">info@cdcn.net.pk</p></li>
+              <li class="d-flex gap-2"><i class="bi bi-telephone-fill"></i><p class="f-para">051 8354601-2</p></li>
+             
+              
+            </ul>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <div class="discription text-center">
+        <p> © 2025. All rights reserved. Designed by SHAN Technologies</p>
+      </div>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_KEY&callback=myMap"></script>
+       <script src="./javascript.js"></script>
+             <script>
+         
+ 
+ // Modal references
+    const loginModal = document.getElementById("loginModal");
+    const signupModal = document.getElementById("signupModal");
+
+    // Buttons
+    const openLogin = document.getElementById("openLogin");
+    const openSignup = document.getElementById("openSignup");
+    const closeLogin = document.getElementById("closeLogin");
+    const closeSignup = document.getElementById("closeSignup");
+
+    // Open modals
+    openLogin.onclick = () => loginModal.style.display = "block";
+    openSignup.onclick = () => signupModal.style.display = "block";
+
+    // Close modals
+    closeLogin.onclick = () => loginModal.style.display = "none";
+    closeSignup.onclick = () => signupModal.style.display = "none";
+
+    // Click outside to close
+    window.onclick = (e) => {
+      if (e.target === loginModal) loginModal.style.display = "none";
+      if (e.target === signupModal) signupModal.style.display = "none";
+    };
+
+    // Switch between modals
+    document.getElementById("switchToSignup").onclick = () => {
+      loginModal.style.display = "none";
+      signupModal.style.display = "block";
+    };
+    document.getElementById("switchToLogin").onclick = () => {
+      signupModal.style.display = "none";
+      loginModal.style.display = "block";
+    };
+
+       </script>
+</body>
+</html>
